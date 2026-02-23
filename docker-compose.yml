@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  postgres:
+    image: postgres:15
+    container_name: ecowatch-postgres
+    environment:
+      POSTGRES_DB: ecowatch
+      POSTGRES_USER: eco
+      POSTGRES_PASSWORD: eco123
+    ports:
+      - "5434:5432"
